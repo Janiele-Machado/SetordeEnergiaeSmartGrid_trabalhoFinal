@@ -177,7 +177,7 @@ trabalho-seguranca-grupo9/
 ├── evidencias/
 │   ├── TESTES.md                  # passo a passo completo de execução com plano de testes contendo prints e saídas dos testes
 └── docs/
-    └── RELATORIO_DE_TESTES.md     # relatório com evidências
+    └── RELATORIO_Técnico.md     # relatório completo com evidências
 ```
 
 ---
@@ -227,11 +227,12 @@ Mais orientações estão no [plano de testes](trabalho-seguranca-grupo9/evidenc
 ---
 
 ## 👥 Equipe
-
-| Integrante | 
 | Janiele de Farias Machado| 
-| Arthur Henrique Dias do Couto | 
-| Emanuel | 
+---
+| Arthur Henrique Dias do Couto| 
+---
+| Emanuel Gonçalves Menezes| 
+---
 
 **Disciplina:** Segurança da Informação · **Curso:** Bacharelado em Sistemas de Informação · **Período:** 6º · **Ano:** 2026
 
