@@ -187,6 +187,7 @@ trabalho-seguranca-grupo9/
 | Documento | Conteúdo |
 |:--|:--|
 | [📖 `evidencias/TESTES.md`](trabalho-seguranca-grupo9/evidencias/TESTES.md) | Passo a passo detalhado de execução, problemas comuns e diferenças entre VM e Docker, com os 20 testes, comandos, resultados esperados e evidências |
+| [📊 Relatório técnico completo](trabalho-seguranca-grupo9/docs/Relatorio_Tecnico_Smart.pdf) | Relatório técnico do projeto em formato PDF |
 
 ---
 
@@ -228,7 +229,6 @@ Mais orientações estão no [plano de testes](trabalho-seguranca-grupo9/evidenc
 ## 👥 Equipe
 
 | Integrante | 
-|:--|:--|
 | Janiele de Farias Machado| 
 | Arthur Henrique Dias do Couto | 
 | Emanuel | 
